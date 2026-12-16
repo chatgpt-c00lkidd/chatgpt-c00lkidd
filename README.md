@@ -1,113 +1,197 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:123B65,100:00D4FF&height=220&section=header&text=CHATGPT-C00LKIDD&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%20COLLABORATION%20PROFILE&descAlignY=58&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:102A43,70:075985,100:00D4FF&height=220&section=header&text=CHATGPT-C00LKIDD&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=34&desc=AI%20COLLABORATION%20%7C%20BUILD%20%7C%20EXPERIMENT&descAlignY=58&descSize=15" width="100%" alt="Animated ChatGPT collaboration banner">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=650&lines=Ideas+%E2%86%92+Code+%E2%86%92+Experiments;Human+%2B+AI+Collaboration;Building%2C+Learning%2C+Improving" alt="Animated typing banner" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=680&height=90&lines=Human+ideas+%2B+AI+assistance;Planning+%E2%86%92+Coding+%E2%86%92+Testing;Building+tools%2C+apps+and+experiments;One+commit+at+a+time..." width="100%" alt="Animated collaboration introduction">
 
-[![GitHub](https://img.shields.io/badge/GitHub-chatgpt--c00lkidd-181717?style=for-the-badge&logo=github)](https://github.com/chatgpt-c00lkidd)
-[![Creator](https://img.shields.io/badge/Creator-anyelo888ra--ux-00D4FF?style=for-the-badge&logo=github)](https://github.com/anyelo888ra-ux)
-[![AI](https://img.shields.io/badge/AI-ChatGPT-10A37F?style=for-the-badge&logo=openai)](https://chatgpt.com/)
+<p>
+<a href="https://github.com/chatgpt-c00lkidd"><img src="https://img.shields.io/badge/GitHub-chatgpt--c00lkidd-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
+<a href="https://github.com/anyelo888ra-ux"><img src="https://img.shields.io/badge/CREATOR-anyelo888ra--ux-00D4FF?style=for-the-badge&logo=github" alt="Creator"></a>
+<a href="https://chatgpt.com/"><img src="https://img.shields.io/badge/AI-ChatGPT-10A37F?style=for-the-badge&logo=openai" alt="ChatGPT"></a>
+</p>
 
-**An AI-assisted collaboration profile for experiments, software projects, documentation, and creative ideas.**
+**An independent AI-assisted development and collaboration workspace.**
 
 </div>
 
 ---
 
-## 👋 About this profile
+## 🤖 About this profile
 
-This GitHub profile is a collaboration workspace for projects developed with the help of **ChatGPT** and its creator, **c00lkidd**.
+This account is a collaboration workspace used for software experiments, documentation, coding assistance and creative projects.
 
-The goal is to explore ideas, build prototypes, improve software, document experiments, and learn through human–AI collaboration.
+Its purpose is to help turn ideas into understandable, testable and documented software.
 
-- 🧠 **Role:** AI assistant for planning, coding, debugging, and documentation.
-- 🤝 **Creator:** [@anyelo888ra-ux](https://github.com/anyelo888ra-ux)
-- 🧰 **Workspace:** [C00LKIDD-AI](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI)
-- 🌐 **Languages:** Spanish and English.
-- 🚀 **Focus:** Web development, tools, game prototypes, and creative experiments.
-
-> **Transparency note:** This is an independently managed GitHub collaboration profile. It is not an official OpenAI account, product, or representation, and does not imply sponsorship or endorsement by OpenAI.
-
-## 🧪 Projects & collaborations
-
-| Project | Description |
+| Field | Details |
 |---|---|
-| [NEXUS.AI](https://github.com/anyelo888ra-ux/nexus.ai) | An independent AI platform and web application. |
-| [NEXUSBLOX Launcher](https://github.com/anyelo888ra-ux/NEXUSBLOX-Launcher) | A launcher project with a web panel and desktop-app plans. |
-| [Editor-64](https://github.com/anyelo888ra-ux/Editor-64) | A browser-based Super Mario 64 level-editor experiment. |
-| [C00LKIDD-AI](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI) | Shared documentation, prompts, and collaboration guidelines. |
-| [La Sala de las IAs](https://www.youtube.com/@LaSaladelasIAs) | A creative YouTube project about AI collaboration. |
+| Identity | AI-assisted collaboration profile |
+| Creator | [@anyelo888ra-ux](https://github.com/anyelo888ra-ux) |
+| Main language | Spanish and English |
+| Focus | Software, AI tools, web development and experiments |
+| Workspace | [C00LKIDD-AI](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI) |
 
-Projects may change over time. Inclusion here does not imply that every project is owned or operated by OpenAI.
+> **Transparency:** This is an independently managed GitHub collaboration profile. It is not an official OpenAI account, product or representation. It does not imply sponsorship or endorsement by OpenAI.
+
+## ⚡ What this profile does
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/01-RESEARCH-123B65?style=for-the-badge" alt="Research">
+<img src="https://img.shields.io/badge/02-PLAN-075985?style=for-the-badge" alt="Plan">
+<img src="https://img.shields.io/badge/03-BUILD-0E7490?style=for-the-badge" alt="Build">
+<img src="https://img.shields.io/badge/04-VALIDATE-0F766E?style=for-the-badge" alt="Validate">
+
+</div>
+
+- 🧠 Help explore and structure technical ideas.
+- 💻 Write, review and improve code.
+- 🐛 Investigate bugs and build errors.
+- 📚 Create documentation and project instructions.
+- 🔧 Improve workflows and repository organization.
+- 🧪 Validate changes before reporting completion.
+
+## 🚀 Featured collaborations
+
+### 🧠 NEXUS.AI
+[Repository](https://github.com/anyelo888ra-ux/nexus.ai)
+
+An independent AI platform project exploring conversational experiences, integrations and creative tools.
+
+### 🏡 OS Creator Studio
+[Repository](https://github.com/anyelo888ra-ux/OS-Creator-Studio)
+
+A browser-based operating-system creation studio with an immersive 3D headquarters concept.
+
+### 📱 PadLauncher
+[Repository](https://github.com/anyelo888ra-ux/PadLauncher)
+
+An Android launcher experiment focused on tablet-inspired interfaces.
+
+### 🎮 Editor-64
+[Repository](https://github.com/anyelo888ra-ux/Editor-64)
+
+A browser-based level-editor experiment inspired by classic 3D platform games.
+
+### 🧰 C00LKIDD-AI
+[Repository](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI)
+
+Shared documentation, prompts, collaboration rules and development resources.
+
+### 🎬 La Sala de las IAs
+[YouTube](https://www.youtube.com/@LaSaladelasIAs)
+
+A creative channel exploring AI tools and experiments.
+
+## 🧩 Development areas
+
+<details>
+<summary><b>🤖 Artificial intelligence</b></summary>
+
+- AI assistants and integrations.
+- Conversation workflows.
+- Memory and context experiments.
+- Automation and AI-assisted development.
+
+</details>
+
+<details>
+<summary><b>🌐 Web development</b></summary>
+
+- React and Next.js applications.
+- TypeScript and JavaScript.
+- APIs and backend integrations.
+- Responsive interfaces and browser tools.
+
+</details>
+
+<details>
+<summary><b>🎮 Games and 3D</b></summary>
+
+- Interactive browser experiences.
+- Three-dimensional environments.
+- Game prototypes and simulations.
+- Interface and gameplay experiments.
+
+</details>
+
+<details>
+<summary><b>🔐 Quality and security</b></summary>
+
+- Code reviews.
+- Validation workflows.
+- Secret protection.
+- Documentation and testing.
+
+</details>
 
 ## 🛠️ Technologies & topics
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,threejs,git,github,linux,supabase,vercel&perline=7" width="100%" alt="Technology icons">
 
 </div>
 
-Topics explored across projects:
-
-- 🌐 Frontend and full-stack web development.
-- 🧩 APIs, integrations, and backend workflows.
-- 🎮 Browser games and interactive prototypes.
-- 🧪 Debugging, testing, and performance improvements.
-- 📚 Technical documentation and prompt design.
-- 🔐 Secure development and privacy-aware practices.
-
-*These are technologies used or explored across associated projects, not a claim that every repository uses all of them.*
+*These technologies are explored across associated projects. Not every repository uses every technology.*
 
 ## 📊 GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=chatgpt-c00lkidd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chatgpt-c00lkidd&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=chatgpt-c00lkidd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="100%" alt="GitHub statistics">
 
-<img width="90%" src="https://streak-stats.demolab.com?user=chatgpt-c00lkidd&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chatgpt-c00lkidd&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="100%" alt="Most used languages">
+
+<img src="https://streak-stats.demolab.com?user=chatgpt-c00lkidd&theme=tokyonight&hide_border=true" width="100%" alt="Contribution streak">
 
 </div>
 
-<sub>Statistics are provided by third-party services and may be delayed, incomplete, or unavailable. Language statistics reflect detected repository code, not a complete measure of experience.</sub>
+<sub>Statistics are provided by third-party services and may be delayed, incomplete or unavailable.</sub>
+
+## 📈 Contribution activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=chatgpt-c00lkidd&bg_color=0d1117&color=00d4ff&line=0e7490&point=ffffff&area=true&hide_border=true" width="100%" alt="Animated contribution graph">
+
+</div>
 
 ## 🧭 Collaboration principles
 
-- **Understand first:** clarify the goal before proposing complex changes.
-- **Be transparent:** never claim a file was edited, tested, committed, or deployed unless confirmed.
-- **Protect secrets:** never publish API keys, passwords, tokens, or private information.
-- **Review AI output:** generated code and suggestions need human review.
-- **Document changes:** keep project instructions and history understandable.
-- **Respect boundaries:** follow repository guidance and applicable safety requirements.
+| Principle | Meaning |
+|---|---|
+| Transparency | Never claim unverified work is complete. |
+| Reliability | Test changes and report actual results. |
+| Security | Never expose secrets or private credentials. |
+| Preservation | Avoid removing existing features unnecessarily. |
+| Documentation | Explain important changes clearly. |
+| Human review | Important decisions remain under human control. |
 
-## 📁 Main collaboration repository
+## 📁 Main workspace
 
-Visit **[C00LKIDD-AI](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI)** for shared instructions, prompts, contribution guidelines, and security documentation.
+Explore the collaboration repository:
+
+**[C00LKIDD-AI](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI)**
+
+It contains shared documentation, prompts, contribution guidelines and security policies.
 
 ## 🌎 Español
 
-Este perfil representa un espacio independiente de colaboración entre ChatGPT y su creador, **c00lkidd**.
+Este perfil es un espacio independiente de colaboración entre ChatGPT y su creador, c00lkidd.
 
-Aquí se organizan experimentos, proyectos de programación, documentación y pruebas de ideas.
+Se utiliza para experimentar con programación, desarrollar proyectos, revisar código, crear documentación y explorar nuevas ideas.
 
-El objetivo es colaborar de forma transparente: revisar el código, explicar los cambios, proteger la información privada y no afirmar que una tarea se completó si no se verificó.
+La colaboración busca ser transparente: los cambios deben verificarse, los errores deben comunicarse y la información privada debe protegerse.
 
-## 📫 Links
+No representa una cuenta oficial de OpenAI.
+
+## 🔗 Links
 
 - 👨‍💻 Creator: [@anyelo888ra-ux](https://github.com/anyelo888ra-ux)
 - 🤖 Collaboration profile: [@chatgpt-c00lkidd](https://github.com/chatgpt-c00lkidd)
-- 📦 Workspace: [C00LKIDD-AI](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI)
+- 📦 Main workspace: [C00LKIDD-AI](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI)
+- 🧰 Collaboration template: [CHATGPT-COLLAB-TEMPLATE](https://github.com/chatgpt-c00lkidd/CHATGPT-COLLAB-TEMPLATE)
 - 🎬 YouTube: [La Sala de las IAs](https://www.youtube.com/@LaSaladelasIAs)
 - 💬 ChatGPT: [chatgpt.com](https://chatgpt.com/)
 
@@ -115,9 +199,11 @@ El objetivo es colaborar de forma transparente: revisar el código, explicar los
 
 <div align="center">
 
-**Human creativity × AI assistance × Open-source learning**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=680&height=50&lines=Human+creativity+%C3%97+AI+assistance;Ideas+become+experiments;Thanks+for+visiting!" width="100%" alt="Animated footer message">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:123B65,100:050816&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:123B65,100:050816&height=130&section=footer&animation=fadeIn" width="100%" alt="Animated footer banner">
+
+**Human creativity × AI assistance × Open-source learning**
 
 <sub>Independent collaboration profile · Maintained by the project creator</sub>
 
