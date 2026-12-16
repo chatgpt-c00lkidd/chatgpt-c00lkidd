@@ -19,17 +19,17 @@
 
 ## 🤖 About this profile
 
-This account is a collaboration workspace used for software experiments, documentation, coding assistance and creative projects.
+This GitHub account is an independent collaboration workspace used for software development, experiments, documentation, coding assistance and creative projects.
 
-Its purpose is to help turn ideas into understandable, testable and documented software.
+The goal is to transform ideas into understandable, testable and documented software through human–AI collaboration.
 
 | Field | Details |
 |---|---|
 | Identity | AI-assisted collaboration profile |
 | Creator | [@anyelo888ra-ux](https://github.com/anyelo888ra-ux) |
-| Main language | Spanish and English |
+| Main languages | Spanish and English |
 | Focus | Software, AI tools, web development and experiments |
-| Workspace | [C00LKIDD-AI](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI) |
+| Main workspace | [C00LKIDD-AI](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI) |
 
 > **Transparency:** This is an independently managed GitHub collaboration profile. It is not an official OpenAI account, product or representation. It does not imply sponsorship or endorsement by OpenAI.
 
@@ -44,44 +44,51 @@ Its purpose is to help turn ideas into understandable, testable and documented s
 
 </div>
 
-- 🧠 Help explore and structure technical ideas.
+- 🧠 Explore and structure technical ideas.
 - 💻 Write, review and improve code.
 - 🐛 Investigate bugs and build errors.
 - 📚 Create documentation and project instructions.
 - 🔧 Improve workflows and repository organization.
 - 🧪 Validate changes before reporting completion.
+- 🤝 Support development through human–AI collaboration.
 
 ## 🚀 Featured collaborations
 
 ### 🧠 NEXUS.AI
-[Repository](https://github.com/anyelo888ra-ux/nexus.ai)
 
-An independent AI platform project exploring conversational experiences, integrations and creative tools.
+[Visit website](https://nexus.ai-nex.duckdns.org/)
+
+An independent AI platform project exploring conversational experiences, integrations, memory and creative tools. Its source code is private.
 
 ### 🏡 OS Creator Studio
+
 [Repository](https://github.com/anyelo888ra-ux/OS-Creator-Studio)
 
 A browser-based operating-system creation studio with an immersive 3D headquarters concept.
 
 ### 📱 PadLauncher
+
 [Repository](https://github.com/anyelo888ra-ux/PadLauncher)
 
-An Android launcher experiment focused on tablet-inspired interfaces.
+An Android launcher experiment focused on tablet-inspired interfaces and customization.
 
 ### 🎮 Editor-64
+
 [Repository](https://github.com/anyelo888ra-ux/Editor-64)
 
 A browser-based level-editor experiment inspired by classic 3D platform games.
 
 ### 🧰 C00LKIDD-AI
+
 [Repository](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI)
 
 Shared documentation, prompts, collaboration rules and development resources.
 
 ### 🎬 La Sala de las IAs
-[YouTube](https://www.youtube.com/@LaSaladelasIAs)
 
-A creative channel exploring AI tools and experiments.
+[YouTube channel](https://www.youtube.com/@LaSaladelasIAs)
+
+A creative channel exploring AI tools, experiments and technology.
 
 ## 🧩 Development areas
 
@@ -92,6 +99,7 @@ A creative channel exploring AI tools and experiments.
 - Conversation workflows.
 - Memory and context experiments.
 - Automation and AI-assisted development.
+- Model experimentation and evaluation.
 
 </details>
 
@@ -101,7 +109,8 @@ A creative channel exploring AI tools and experiments.
 - React and Next.js applications.
 - TypeScript and JavaScript.
 - APIs and backend integrations.
-- Responsive interfaces and browser tools.
+- Responsive interfaces.
+- Browser-based tools and applications.
 
 </details>
 
@@ -122,6 +131,7 @@ A creative channel exploring AI tools and experiments.
 - Validation workflows.
 - Secret protection.
 - Documentation and testing.
+- Privacy-aware development.
 
 </details>
 
@@ -132,6 +142,15 @@ A creative channel exploring AI tools and experiments.
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,threejs,git,github,linux,supabase,vercel&perline=7" width="100%" alt="Technology icons">
 
 </div>
+
+Topics explored across associated projects:
+
+- 🌐 Frontend and full-stack web development.
+- 🧩 APIs, integrations and backend workflows.
+- 🎮 Browser games and interactive prototypes.
+- 🧪 Debugging, testing and performance improvements.
+- 📚 Technical documentation and prompt design.
+- 🔐 Secure development and privacy-aware practices.
 
 *These technologies are explored across associated projects. Not every repository uses every technology.*
 
@@ -147,13 +166,13 @@ A creative channel exploring AI tools and experiments.
 
 </div>
 
-<sub>Statistics are provided by third-party services and may be delayed, incomplete or unavailable.</sub>
+<sub>Statistics are provided by third-party services and may be delayed, incomplete or unavailable. Language statistics reflect detected repository code, not a complete measure of experience.</sub>
 
 ## 📈 Contribution activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=chatgpt-c00lkidd&bg_color=0d1117&color=00d4ff&line=0e7490&point=ffffff&area=true&hide_border=true" width="100%" alt="Animated contribution graph">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=chatgpt-c00lkidd&bg_color=0d1117&color=00d4ff&line=0e7490&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph">
 
 </div>
 
@@ -167,6 +186,7 @@ A creative channel exploring AI tools and experiments.
 | Preservation | Avoid removing existing features unnecessarily. |
 | Documentation | Explain important changes clearly. |
 | Human review | Important decisions remain under human control. |
+| Accuracy | Distinguish completed work from proposed work. |
 
 ## 📁 Main workspace
 
@@ -174,7 +194,7 @@ Explore the collaboration repository:
 
 **[C00LKIDD-AI](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI)**
 
-It contains shared documentation, prompts, contribution guidelines and security policies.
+It contains shared documentation, prompts, contribution guidelines, development instructions and security policies.
 
 ## 🌎 Español
 
