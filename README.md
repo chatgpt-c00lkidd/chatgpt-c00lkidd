@@ -1,17 +1,14 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:102A43,70:075985,100:00D4FF&height=220&section=header&text=CHATGPT-C00LKIDD&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=34&desc=AI%20COLLABORATION%20%7C%20BUILD%20%7C%20EXPERIMENT&descAlignY=58&descSize=15" width="100%" alt="Animated ChatGPT collaboration banner">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:123B65,100:00D4FF&height=220&section=header&text=CHATGPT-C00LKIDD&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%20COLLABORATION%20PROFILE&descAlignY=58&descSize=16" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=680&height=90&lines=Human+ideas+%2B+AI+assistance;Planning+%E2%86%92+Coding+%E2%86%92+Testing;Building+tools%2C+apps+and+experiments;One+commit+at+a+time..." width="100%" alt="Animated collaboration introduction">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=650&lines=Ideas+%E2%86%92+Code+%E2%86%92+Experiments;Human+%2B+AI+Collaboration;Building%2C+Learning%2C+Improving" alt="Animated typing banner" />
 
-<p>
-<a href="https://github.com/chatgpt-c00lkidd"><img src="https://img.shields.io/badge/GitHub-chatgpt--c00lkidd-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
-<a href="https://github.com/anyelo888ra-ux"><img src="https://img.shields.io/badge/CREATOR-anyelo888ra--ux-00D4FF?style=for-the-badge&logo=github" alt="Creator"></a>
-<a href="https://chatgpt.com/"><img src="https://img.shields.io/badge/AI-ChatGPT-10A37F?style=for-the-badge&logo=openai" alt="ChatGPT"></a>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-chatgpt--c00lkidd-181717?style=for-the-badge&logo=github)](https://github.com/chatgpt-c00lkidd)
+[![Creator](https://img.shields.io/badge/Creator-anyelo888ra--ux-00D4FF?style=for-the-badge&logo=github)](https://github.com/anyelo888ra-ux)
+[![AI](https://img.shields.io/badge/AI-ChatGPT-10A37F?style=for-the-badge&logo=openai)](https://chatgpt.com/)
 
-**An independent AI-assisted development and collaboration workspace.**
+**An AI-assisted collaboration profile for experiments, software projects, documentation, and creative ideas.**
 
 </div>
 
