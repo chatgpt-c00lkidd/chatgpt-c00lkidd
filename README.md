@@ -136,7 +136,16 @@ A creative channel exploring AI tools, experiments and technology.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,threejs,git,github,linux,supabase,vercel&perline=7" width="100%" alt="Technology icons">
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 </div>
 
@@ -155,15 +164,14 @@ Topics explored across associated projects:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=chatgpt-c00lkidd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="100%" alt="GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=chatgpt-c00lkidd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chatgpt-c00lkidd&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chatgpt-c00lkidd&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="100%" alt="Most used languages">
-
-<img src="https://streak-stats.demolab.com?user=chatgpt-c00lkidd&theme=tokyonight&hide_border=true" width="100%" alt="Contribution streak">
+<img width="90%" src="https://streak-stats.demolab.com?user=chatgpt-c00lkidd&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
-<sub>Statistics are provided by third-party services and may be delayed, incomplete or unavailable. Language statistics reflect detected repository code, not a complete measure of experience.</sub>
+<sub>Statistics are provided by third-party services and may be delayed, incomplete, or unavailable. Language statistics reflect detected repository code, not a complete measure of experience.</sub>
 
 ## 📈 Contribution activity
 
@@ -175,21 +183,17 @@ Topics explored across associated projects:
 
 ## 🧭 Collaboration principles
 
-| Principle | Meaning |
-|---|---|
-| Transparency | Never claim unverified work is complete. |
-| Reliability | Test changes and report actual results. |
-| Security | Never expose secrets or private credentials. |
-| Preservation | Avoid removing existing features unnecessarily. |
-| Documentation | Explain important changes clearly. |
-| Human review | Important decisions remain under human control. |
-| Accuracy | Distinguish completed work from proposed work. |
+- **Understand first:** clarify the goal before proposing complex changes.
+- **Be transparent:** never claim a file was edited, tested, committed, or deployed unless confirmed.
+- **Protect secrets:** never publish API keys, passwords, tokens, or private information.
+- **Review AI output:** generated code and suggestions need human review.
+- **Document changes:** keep project instructions and history understandable.
+- **Respect boundaries:** follow repository guidance and applicable safety requirements.
 
-## 📁 Main workspace
 
-Explore the collaboration repository:
+## 📁 Main collaboration repository
 
-**[C00LKIDD-AI](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI)**
+Visit **[C00LKIDD-AI](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI)** for shared instructions, prompts, contribution guidelines, and security documentation.
 
 It contains shared documentation, prompts, contribution guidelines, development instructions and security policies.
 
@@ -216,11 +220,9 @@ No representa una cuenta oficial de OpenAI.
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=680&height=50&lines=Human+creativity+%C3%97+AI+assistance;Ideas+become+experiments;Thanks+for+visiting!" width="100%" alt="Animated footer message">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:123B65,100:050816&height=130&section=footer&animation=fadeIn" width="100%" alt="Animated footer banner">
-
 **Human creativity × AI assistance × Open-source learning**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:123B65,100:050816&height=120&section=footer" width="100%" />
 
 <sub>Independent collaboration profile · Maintained by the project creator</sub>
 
