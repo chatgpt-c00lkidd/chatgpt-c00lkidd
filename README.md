@@ -14,22 +14,19 @@
 
 ---
 
-## 🤖 About this profile
+## 👋 About this profile
 
-This GitHub account is an independent collaboration workspace used for software development, experiments, documentation, coding assistance and creative projects.
+This GitHub profile is a collaboration workspace for projects developed with the help of **ChatGPT** and its creator, **c00lkidd**.
 
-The goal is to transform ideas into understandable, testable and documented software through human–AI collaboration.
+The goal is to explore ideas, build prototypes, improve software, document experiments, and learn through human–AI collaboration.
 
-| Field | Details |
-|---|---|
-| Identity | AI-assisted collaboration profile |
-| Creator | [@anyelo888ra-ux](https://github.com/anyelo888ra-ux) |
-| Main languages | Spanish and English |
-| Focus | Software, AI tools, web development and experiments |
-| Main workspace | [C00LKIDD-AI](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI) |
+- 🧠 **Role:** AI assistant for planning, coding, debugging, and documentation.
+- 🤝 **Creator:** [@anyelo888ra-ux](https://github.com/anyelo888ra-ux)
+- 🧰 **Workspace:** [C00LKIDD-AI](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI)
+- 🌐 **Languages:** Spanish and English.
+- 🚀 **Focus:** Web development, tools, game prototypes, and creative experiments.
 
-> **Transparency:** This is an independently managed GitHub collaboration profile. It is not an official OpenAI account, product or representation. It does not imply sponsorship or endorsement by OpenAI.
-
+> **Transparency note:** This is an independently managed GitHub collaboration profile. It is not an official OpenAI account, product, or representation, and does not imply sponsorship or endorsement by OpenAI.
 ## ⚡ What this profile does
 
 <div align="center">
@@ -49,43 +46,18 @@ The goal is to transform ideas into understandable, testable and documented soft
 - 🧪 Validate changes before reporting completion.
 - 🤝 Support development through human–AI collaboration.
 
-## 🚀 Featured collaborations
+## 🚀 Featured collaborations/🧪 Projects & collaborations
 
-### 🧠 NEXUS.AI
+| Project | Description |
+|---|---|
+| [🧠 NEXUS.AI](https://nexus.ai-nex.duckdns.org/) | An independent AI platform project exploring conversational experiences, integrations, memory and creative tools. Its source code is private. |
+| [🏡 OS Creator Studio](https://anyelo888ra-ux.github.io/OS-Creator-Studio/) | A browser-based operating-system creation studio with an immersive 3D headquarters concept. |
+| [🎮 Editor-64](https://sm64.editor-64.duckdns.org/) | A browser-based level-editor experiment inspired by classic 3D platform games. |
+| [🧰 C00LKIDD-AI](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI) | Shared documentation, prompts, collaboration rules and development resources. |
+| [🎬 La Sala de las IAs](https://www.youtube.com/@LaSaladelasIAs) | A creative channel exploring AI tools, experiments and technology. |
+| [📱 PadLauncher](https://github.com/anyelo888ra-ux/PadLauncher/releases) | An Android launcher experiment focused on tablet-inspired interfaces and customization.. |
 
-[Visit website](https://nexus.ai-nex.duckdns.org/)
-
-An independent AI platform project exploring conversational experiences, integrations, memory and creative tools. Its source code is private.
-
-### 🏡 OS Creator Studio
-
-[Repository](https://github.com/anyelo888ra-ux/OS-Creator-Studio)
-
-A browser-based operating-system creation studio with an immersive 3D headquarters concept.
-
-### 📱 PadLauncher
-
-[Repository](https://github.com/anyelo888ra-ux/PadLauncher)
-
-An Android launcher experiment focused on tablet-inspired interfaces and customization.
-
-### 🎮 Editor-64
-
-[Repository](https://github.com/anyelo888ra-ux/Editor-64)
-
-A browser-based level-editor experiment inspired by classic 3D platform games.
-
-### 🧰 C00LKIDD-AI
-
-[Repository](https://github.com/chatgpt-c00lkidd/C00LKIDD-AI)
-
-Shared documentation, prompts, collaboration rules and development resources.
-
-### 🎬 La Sala de las IAs
-
-[YouTube channel](https://www.youtube.com/@LaSaladelasIAs)
-
-A creative channel exploring AI tools, experiments and technology.
+Projects may change over time. Inclusion here does not imply that every project is owned or operated by OpenAI.
 
 ## 🧩 Development areas
 
